@@ -1,13 +1,16 @@
 {
-  "versionCode": 4,
-  "versionName": "2.5.3",
+  "versionCode": 5,
+  "versionName": "2.6.0",
   "android": {
-    "url": "https://raw.githubusercontent.com/primahutamadeva-ui/donposal-korelasi-update/main/Donposal-Korelasi-v2.5.3.apk",
-    "sha256": "cb0c20b1bf9f4e56a7a5a6138f8ce8003ee1566417764711f61fbb760467e84a",
-    "size": 2958891
+    "url": "https://raw.githubusercontent.com/primahutamadeva-ui/donposal-korelasi-update/main/Donposal-Korelasi-v2.6.0.apk",
+    "sha256": "42adf56b4f1c15500133ac3155b8591e8c885f7e0ec82818cd8dd324c4c63e18",
+    "size": 2966075
   },
   "notes": [
-    "Menu tab bawah selalu terlihat (fixed), tidak perlu scroll ke bawah untuk pindah tab.",
-    "Fitur cek pembaruan otomatis dari update.json GitHub publik, lengkap dengan verifikasi SHA-256 dan download & install langsung di aplikasi."
+    "Rombak total tampilan baru yang jauh lebih bersih, modern, kontras tinggi, dan mudah dipahami (logika trading tetap 100% sama dengan Windows v2.5.2).",
+    "Tab Sinyal kini punya Ringkasan Pasar bahasa Indonesia, daftar syarat visual (Zona, DXY, Gerbang, EMA, Meter, Risiko), progress bar SL-Entry-TP untuk sinyal aktif terkunci, serta filter cepat & detail saat kartu diketuk.",
+    "Tab Meter menampilkan kartu Terkuat vs Terlemah beserta kandidat arah pasangan paling kontras, tab Matriks punya filter Pair Pantauan, dan tab Riwayat dilengkapi grafik rasio Win/Loss.",
+    "Tab Atur dirapikan dengan Mode Cepat (Live/Demo & Swing/Harian) serta menu lipat (accordion) agar tidak penuh.",
+    "Menu tab bawah tetap selalu terlihat (fixed) dan pembaruan otomatis dari GitHub update.json aktif."
   ]
 }
