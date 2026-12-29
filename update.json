@@ -1,0 +1,13 @@
+{
+  "versionCode": 4,
+  "versionName": "2.5.3",
+  "android": {
+    "url": "https://raw.githubusercontent.com/primahutamadeva-ui/donposal-korelasi-update/main/Donposal-Korelasi-v2.5.3.apk",
+    "sha256": "cb0c20b1bf9f4e56a7a5a6138f8ce8003ee1566417764711f61fbb760467e84a",
+    "size": 2958891
+  },
+  "notes": [
+    "Menu tab bawah selalu terlihat (fixed), tidak perlu scroll ke bawah untuk pindah tab.",
+    "Fitur cek pembaruan otomatis dari update.json GitHub publik, lengkap dengan verifikasi SHA-256 dan download & install langsung di aplikasi."
+  ]
+}
